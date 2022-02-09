@@ -8,7 +8,7 @@ We have decided to have a main infra repo with Flux and all apps must come from 
 Jitsi for the Dorfadventure instance of Workadventure. Currecntly archived. Should be unarchived?
 
 ## [docker-jitsi-meet](https://github.com/ffddorf/docker-jitsi-meet)
-A fork of the upstream repo. Not needed? See branch kube1.
+A fork of the upstream repo. I should use it to offer patches to the upstream re: how to do Jitsi on Kubernetes, etc.
 
 ## [dorfadventure-flux](dorfadventure-flux)
 This is what runs on the cluster. Uses [Flux](https://fluxcd.io/) to bring everything together. Only infrasturcutre is declared directly in there.
