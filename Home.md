@@ -14,7 +14,7 @@ A fork of the upstream repo. Not needed? See branch kube1.
 This is what runs on the cluster. Uses [Flux](https://fluxcd.io/) to bring everything together. Only infrasturcutre is declared directly in there.
 
 ## [jitsi-k8s](https://github.com/ffddorf/jitsi-k8s)
-Grafana for the Freifunk Düsseldorf Jitsi instance. The Jitsi itself is a Debian VM because Kubernetes can't do IPv6 yet.
+Grafana for the Freifunk Düsseldorf Jitsi instance. The Jitsi itself is a Debian VM because Kubernetes can't do IPv6 yet. Not part of the Dorfadventure project.
 
 ## [workadventure](https://github.com/ffddorf/workadventure)
 A fork of the upstream with cofiguration from us. Workadventure images must be build with your configuration in. Also, we're building these images using [Quay](https://quay.io/organization/ffddorf) and it also requires that you own therepo it's building from.
