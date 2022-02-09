@@ -17,7 +17,7 @@ This is what runs on the cluster. Uses [Flux](https://fluxcd.io/) to bring every
 Grafana for the Freifunk Düsseldorf Jitsi instance? Not part of the Dorfadventure project. Where is their Jitsi itself?
 
 ## [workadventure](https://github.com/ffddorf/workadventure)
-Just a fork of the upstream?
+Just a fork of the upstream? Not needed?
 
 ## [workadventure-k8s](https://github.com/ffddorf/workadventure-k8s)
 Our Workadventure and Jitsi config. Should be split?
