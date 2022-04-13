@@ -22,5 +22,5 @@ A fork of the upstream with cofiguration from us. Workadventure images must be b
 ## [workadventure-k8s](https://github.com/ffddorf/workadventure-k8s)
 Our Workadventure and Jitsi config. Should be split?
 
-## [k3os-on-proxmox](https://github.com/ffddorf/k3os-on-proxmox/wiki)
+## [dorfadventure](https://github.com/ffddorf/dorfadventure/wiki)
 We use this Wiki for our meeting notes.
